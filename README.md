@@ -4,6 +4,15 @@ Juego de estrategia por turnos para navegador. Siete castillos, tres reinos riva
 
 > Estado: **v1.0 cerrada y validada en una primera partida humana**. Motor determinista, interfaz completa, guardado local, exportación/importación y 28 pruebas automatizadas en verde.
 
+**Repositorio:** <https://github.com/DanielCB096/reinos-en-guerra>
+
+```powershell
+git clone https://github.com/DanielCB096/reinos-en-guerra.git
+cd reinos-en-guerra
+npm install
+npm run dev
+```
+
 ---
 
 ## Cómo jugar
